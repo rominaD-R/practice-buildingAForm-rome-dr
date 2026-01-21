@@ -2,6 +2,10 @@
     box-sizing: border-box;
 }
 
+header {
+    padding: 20px;
+}
+
 body {
     margin: 0;
     font-family: 'Arial';
@@ -15,10 +19,27 @@ body {
 
 textarea {
     width: 100%;
+    max-width: 100%;
+    min-height: 100px;
 }
 
-input {
+legend {
+    padding: 0;
+    margin-bottom: 6px;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+input[type='text'], input[type='password'], input[type='email'] {
+    padding: 5px 7px;
+    font-size: 18px;
     margin-bottom: 15px;
+    width: 350px;
 }
 
 input[type='submit'] {

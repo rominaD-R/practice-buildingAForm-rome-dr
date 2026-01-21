@@ -19,20 +19,28 @@
         <section class="text-box">
             <form action="submit" method="post">
                 <!-- Name Input -->
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name" placeholder="Full Name" required>
-                <br>
+                <div>
+                    <label for="name">Name*</label>
+                    <br>
+                    <input type="text" id="name" name="name" placeholder="Full Name" required>
+                </div>
 
                 <!-- Email Input -->
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                <div>
+                    <label for="email">Email*</label>
+                    <br>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </div>
 
                 <!-- Password -->
-                <label for="password">Password:</label>
-                <input type="password" id="password" name="password" placeholder="Enter password" required>
+                <div>
+                    <label for="password">Password*</label>
+                    <br>
+                    <input type="password" id="password" name="password" placeholder="Enter password" required>
+                </div>
 
                 <fieldset>
-                    <label for="category">Feedback Category:</label>
+                    <label for="category">Feedback Category</label>
                     <select id="category" name="category">
                         <option value="us">United States</option>
                         <option value="ca">Canada</option>
@@ -42,7 +50,7 @@
 
                 <!-- Contact Method -->
                 <fieldset>
-                    <legend>Preferred Contact Method:</legend>
+                    <legend>Preferred Contact Method</legend>
                     <label for="email-contact">
                         <input type="radio" id="email-contact" name="contact" value="email" checked> Email
                     </label>
@@ -53,16 +61,18 @@
 
                 <!-- Interests -->
                 <fieldset>
-                    <legend>Select Your Interests:</legend>
+                    <legend>Select Your Interests</legend>
                     <label for="coding">
                         <input type="checkbox" id="coding" name="interests" value="coding"> Coding
                     </label>
+                    <br>
                     <label for="design">
                         <input type="checkbox" id="design" name="interests" value="design"> Design
                     </label>
                 </fieldset>
 
-                <label for="message">Your message:</label><br>
+                <label for="message">Comments (optional)</label>
+                <br>
                 <textarea name="message" id="message"></textarea>
                 <br>
 
