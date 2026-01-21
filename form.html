@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Making HTML form for LaunchCode practice.">
+    <link rel="stylesheet" href="css/form.css">
+    <title>LaunchCode Form Practice</title>
+</head>
+<body>
+    <header>
+        <h1>Our Feedback Form</h1>
+        <p>
+            Thank you for using our service. Please fill out our feedback form to let us know what you liked 
+            and what we can improve on.
+        </p>
+    </header>
+    <main>
+        <section class="text-box">
+            <form action="submit" method="post">
+                <!-- Name Input -->
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Full Name" required>
+                <br>
+
+                <!-- Email Input -->
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+
+                <!-- Password -->
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter password" required>
+
+                <fieldset>
+                    <label for="category">Feedback Category:</label>
+                    <select id="category" name="category">
+                        <option value="us">United States</option>
+                        <option value="ca">Canada</option>
+                        <option value="uk">United Kingdom</option>
+                    </select>
+                </fieldset>
+
+                <!-- Contact Method -->
+                <fieldset>
+                    <legend>Preferred Contact Method:</legend>
+                    <label for="email-contact">
+                        <input type="radio" id="email-contact" name="contact" value="email" checked> Email
+                    </label>
+                    <label for="phone-contact">
+                        <input type="radio" id="phone-contact" name="contact" value="phone"> Phone
+                    </label>
+                </fieldset>
+
+                <!-- Interests -->
+                <fieldset>
+                    <legend>Select Your Interests:</legend>
+                    <label for="coding">
+                        <input type="checkbox" id="coding" name="interests" value="coding"> Coding
+                    </label>
+                    <label for="design">
+                        <input type="checkbox" id="design" name="interests" value="design"> Design
+                    </label>
+                </fieldset>
+
+                <label for="message">Your message:</label><br>
+                <textarea name="message" id="message"></textarea>
+                <br>
+
+                <!-- Submit Button -->
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+    </main>
+</body>
+</html>

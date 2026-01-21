@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Arial';
+    font-size: 18px;
+}
+
+.text-box {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+textarea {
+    width: 100%;
+}
+
+input {
+    margin-bottom: 15px;
+}
+
+input[type='submit'] {
+    margin-top: 10px;
+    padding: 10px 20px;
+    font-size: 18px;
+}
